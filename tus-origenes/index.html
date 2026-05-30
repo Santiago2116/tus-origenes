@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tus Orígenes x el Mundo — Estudio especializado en genealogía, ciudadanías italiana, española, alemana, croata, polaca, francesa, portuguesa, argentina y visas internacionales.">
+  <meta name="keywords" content="ciudadanía italiana, ciudadanía española, genealogía, árbol genealógico, visas, ciudadanía alemana, ciudadanía croata, ciudadanía polaca, ciudadanía francesa, ciudadanía portuguesa">
+  <meta property="og:title" content="Tus Orígenes x el Mundo | Genealogía · Ciudadanías · Visas">
+  <meta property="og:description" content="Especialistas en genealogía, ciudadanías europeas y trámites de visas. Más de 2 años acompañando familias en su camino de origen.">
+  <title>Tus Orígenes x el Mundo | Genealogía · Ciudadanías · Visas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+
+      <!-- Logo -->
+      <a href="#inicio" class="header__logo" data-section="inicio">
+        <img src="img/logo.png" alt="Tus Orígenes x el Mundo" class="logo-circular header__logo-img" width="48" height="48">
+        <div class="header__logo-text">
+          <span class="header__logo-name">Tus Orígenes</span>
+          <span class="header__logo-sub">x el Mundo</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav" id="nav">
+        <ul class="nav__menu" id="navMenu">
+
+          <li class="nav__item">
+            <a class="nav__link" data-section="inicio">Inicio</a>
+          </li>
+
+          <!-- GENEALOGÍA dropdown -->
+          <li class="nav__item--dropdown" data-menu="genealogia">
+            <a class="nav__link">
+              Genealogía
+              <svg class="nav__arrow" width="10" height="6" viewBox="0 0 12 8"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner container">
+                <div class="mega-panel__col">
+                  <span class="mega-panel__label">Nuestros Servicios</span>
+                  <a class="mega-item" data-section="genealogia">
+                    <span class="mega-item__flag">📄</span>
+                    <span class="mega-item__text">
+                      <strong>Búsqueda de Actas</strong>
+                      <small>Archivos nacionales e internacionales</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="genealogia">
+                    <span class="mega-item__flag">🌳</span>
+                    <span class="mega-item__text">
+                      <strong>Árbol Genealógico</strong>
+                      <small>Hasta 5 generaciones</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="genealogia">
+                    <span class="mega-item__flag">📋</span>
+                    <span class="mega-item__text">
+                      <strong>Informes Profesionales</strong>
+                      <small>Con validez legal</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="genealogia">
+                    <span class="mega-item__flag">📁</span>
+                    <span class="mega-item__text">
+                      <strong>Gestión de Documentos</strong>
+                      <small>Apostillas y traducciones</small>
+                    </span>
+                  </a>
+                </div>
+                <div class="mega-panel__col mega-panel__col--featured">
+                  <div class="mega-featured">
+                    <span class="mega-featured__tag">Especialistas</span>
+                    <h4>¿Tenés ancestros europeos?</h4>
+                    <p>Encontramos las actas que necesitás para iniciar tu trámite de ciudadanía con éxito garantizado.</p>
+                    <a class="btn btn--primary" data-section="contacto">Consultar gratis →</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- CIUDADANÍAS dropdown -->
+          <li class="nav__item--dropdown" data-menu="ciudadanias">
+            <a class="nav__link">
+              Ciudadanías
+              <svg class="nav__arrow" width="10" height="6" viewBox="0 0 12 8"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner container">
+                <div class="mega-panel__col">
+                  <span class="mega-panel__label">Por País</span>
+                  <a class="mega-item" data-section="ciudadanias" data-ciudadania="italiana">
+                    <span class="mega-item__flag">🇮🇹</span>
+                    <span class="mega-item__text">
+                      <strong>Italiana</strong>
+                      <small>Descendencia directa</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="ciudadanias" data-ciudadania="espanola">
+                    <span class="mega-item__flag">🇪🇸</span>
+                    <span class="mega-item__text">
+                      <strong>Española</strong>
+                      <small>Ley de nietos y memoria democrática</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="ciudadanias" data-ciudadania="polaca">
+                    <span class="mega-item__flag">🇵🇱</span>
+                    <span class="mega-item__text">
+                      <strong>Polaca</strong>
+                      <small>Descendencia confirmada</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="ciudadanias" data-ciudadania="croata">
+                    <span class="mega-item__flag">🇭🇷</span>
+                    <span class="mega-item__text">
+                      <strong>Croata</strong>
+                      <small>Por ascendencia</small>
+                    </span>
+                  </a>
+                </div>
+                <div class="mega-panel__col">
+                  <span class="mega-panel__label">&nbsp;</span>
+                  <a class="mega-item" data-section="ciudadanias" data-ciudadania="argentina">
+                    <span class="mega-item__flag">🇦🇷</span>
+                    <span class="mega-item__text">
+                      <strong>Argentina</strong>
+                      <small>Por naturalización</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="ciudadanias" data-ciudadania="francesa">
+                    <span class="mega-item__flag">🇫🇷</span>
+                    <span class="mega-item__text">
+                      <strong>Francesa</strong>
+                      <small>Por ascendencia</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="ciudadanias" data-ciudadania="alemana">
+                    <span class="mega-item__flag">🇩🇪</span>
+                    <span class="mega-item__text">
+                      <strong>Alemana</strong>
+                      <small>Por descendencia</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="ciudadanias" data-ciudadania="portuguesa">
+                    <span class="mega-item__flag">🇵🇹</span>
+                    <span class="mega-item__text">
+                      <strong>Portuguesa</strong>
+                      <small>Ley de Sefardíes y más</small>
+                    </span>
+                  </a>
+                </div>
+                <div class="mega-panel__col mega-panel__col--featured">
+                  <div class="mega-featured">
+                    <span class="mega-featured__tag">Más solicitada</span>
+                    <h4>Ciudadanía Italiana</h4>
+                    <p>Acceso a toda la Unión Europea con plenos derechos. Tramitamos por vía judicial y administrativa.</p>
+                    <a class="btn btn--primary" data-section="ciudadanias" data-ciudadania="italiana">Ver más →</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- VISAS dropdown -->
+          <li class="nav__item--dropdown" data-menu="visas">
+            <a class="nav__link">
+              Visas &amp; Au Pair
+              <svg class="nav__arrow" width="10" height="6" viewBox="0 0 12 8"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner container">
+                <div class="mega-panel__col">
+                  <span class="mega-panel__label">Destinos</span>
+                  <a class="mega-item" data-section="visas" data-visa="espana">
+                    <span class="mega-item__flag">🇪🇸</span>
+                    <span class="mega-item__text">
+                      <strong>España</strong>
+                      <small>Nómade Digital, Estudios, Trabajo</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="visas" data-visa="eeuu">
+                    <span class="mega-item__flag">🇺🇸</span>
+                    <span class="mega-item__text">
+                      <strong>Estados Unidos</strong>
+                      <small>B1/B2, Estudio, Intercambio</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="visas" data-visa="canada">
+                    <span class="mega-item__flag">🇨🇦</span>
+                    <span class="mega-item__text">
+                      <strong>Canadá</strong>
+                      <small>Turista, Estudio, Super Visa</small>
+                    </span>
+                  </a>
+                  <a class="mega-item" data-section="visas" data-visa="australia">
+                    <span class="mega-item__flag">🇦🇺</span>
+                    <span class="mega-item__text">
+                      <strong>Australia</strong>
+                      <small>Working Holiday, Estudio</small>
+                    </span>
+                  </a>
+                </div>
+                <div class="mega-panel__col">
+                  <span class="mega-panel__label">Programas</span>
+                  <a class="mega-item" data-section="visas" data-visa="aupair">
+                    <span class="mega-item__flag">✨</span>
+                    <span class="mega-item__text">
+                      <strong>Au Pair</strong>
+                      <small>9 países disponibles</small>
+                    </span>
+                  </a>
+                </div>
+                <div class="mega-panel__col mega-panel__col--featured">
+                  <div class="mega-featured">
+                    <span class="mega-featured__tag">¿Primera vez?</span>
+                    <h4>Te guiamos paso a paso</h4>
+                    <p>Desde la elección del destino hasta la aprobación del visado. Acompañamiento completo y personalizado.</p>
+                    <a class="btn btn--primary" data-section="visas">Ver todas las visas →</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav__item">
+            <a class="nav__link nav__link--cta" data-section="contacto">Contacto</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </header>
+
+  <!-- ==================== MAIN ==================== -->
+  <main>
+
+    <!-- ===== INICIO / HERO ===== -->
+    <section data-section="inicio" class="section section--hero active" id="section-inicio">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__orb hero__orb--3"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__label">Genealogía · Ciudadanías · Visas</p>
+          <h1 class="hero__title">
+            Tus Orígenes<br>
+            <span class="hero__title--accent">x el Mundo</span>
+          </h1>
+          <p class="hero__desc">
+            Acompañamos a familias a descubrir sus raíces y acceder a las ciudadanías
+            europeas y visas internacionales que merecen. Servicio personalizado,
+            resultados reales.
+          </p>
+          <div class="hero__actions">
+            <a href="#ciudadanias" class="btn btn--primary" data-section="ciudadanias">Ver Ciudadanías</a>
+            <a href="#contacto" class="btn btn--outline" data-section="contacto">Contactar Ahora</a>
+          </div>
+          <div class="hero__trust">
+            <span>+2 años</span>
+            <span class="trust-sep">·</span>
+            <span>Atención personalizada</span>
+            <span class="trust-sep">·</span>
+            <span>Resultados reales</span>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__logo-wrap">
+            <div class="hero__logo-ring ring-1"></div>
+            <div class="hero__logo-ring ring-2"></div>
+            <div class="hero__logo-ring ring-3"></div>
+            <div class="hero__logo-circle">
+              <img src="img/logo.png" alt="Logo Tus Orígenes x el Mundo" class="logo-circular logo-circular--hero">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll">
+        <svg width="24" height="44" viewBox="0 0 24 44">
+          <rect x="10" y="2" width="4" height="6" rx="2" fill="var(--primary-dark)" opacity="0.7"/>
+          <path d="M12 12 L12 38" stroke="var(--primary-dark)" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M5 30 L12 38 L19 30" stroke="var(--primary-dark)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===== GENEALOGÍA ===== -->
+    <section data-section="genealogia" class="section section--genealogia" id="section-genealogia">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__label">Nuestros servicios</p>
+          <h2 class="section__title">Genealogía Profesional</h2>
+          <p class="section__desc">Descubrí tus raíces con un equipo especializado. Buscamos, verificamos y documentamos tu historia familiar.</p>
+        </div>
+        <div class="cards-grid">
+          <div class="card reveal-item">
+            <div class="card__icon">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="30" fill="var(--bg)" stroke="var(--primary)" stroke-width="1.5"/>
+                <path d="M32 40 Q20 28 12 18" stroke="var(--primary-dark)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <path d="M32 40 Q44 28 52 18" stroke="var(--primary-dark)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <path d="M32 40 Q32 26 32 14" stroke="var(--primary-dark)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <ellipse cx="12" cy="16" rx="7" ry="5" fill="var(--primary)" transform="rotate(-20 12 16)"/>
+                <ellipse cx="52" cy="16" rx="7" ry="5" fill="var(--primary)" transform="rotate(20 52 16)"/>
+                <ellipse cx="32" cy="12" rx="7" ry="5" fill="var(--primary)"/>
+                <rect x="30" y="40" width="4" height="10" rx="1.5" fill="#8B6914"/>
+                <path d="M30 50 Q22 55 16 60" stroke="var(--primary-dark)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <path d="M34 50 Q42 55 48 60" stroke="var(--primary-dark)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Búsqueda de Actas Genealógicas</h3>
+            <p class="card__desc">Localizamos actas de nacimiento, matrimonio y defunción en archivos nacionales e internacionales.</p>
+            <ul class="card__list">
+              <li>Actas de Nacimiento</li>
+              <li>Actas de Matrimonio</li>
+              <li>Actas de Defunción</li>
+            </ul>
+            <a href="#contacto" class="btn btn--ghost" data-section="contacto">Consultar ahora →</a>
+          </div>
+          <div class="card reveal-item">
+            <div class="card__icon">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="30" fill="var(--bg)" stroke="var(--primary)" stroke-width="1.5"/>
+                <circle cx="32" cy="32" r="5" fill="var(--primary-dark)"/>
+                <circle cx="32" cy="14" r="4" fill="var(--primary)"/>
+                <line x1="32" y1="18" x2="32" y2="27" stroke="var(--primary-dark)" stroke-width="1.5"/>
+                <circle cx="16" cy="46" r="4" fill="var(--primary)"/>
+                <line x1="28.5" y1="35.5" x2="18.5" y2="43.5" stroke="var(--primary-dark)" stroke-width="1.5"/>
+                <circle cx="48" cy="46" r="4" fill="var(--primary)"/>
+                <line x1="35.5" y1="35.5" x2="45.5" y2="43.5" stroke="var(--primary-dark)" stroke-width="1.5"/>
+                <circle cx="14" cy="22" r="3" fill="var(--accent)" opacity="0.7"/>
+                <circle cx="50" cy="22" r="3" fill="var(--accent)" opacity="0.7"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Armado de Árbol Genealógico</h3>
+            <p class="card__desc">Construimos tu árbol genealógico completo con toda la documentación respaldatoria encontrada.</p>
+            <ul class="card__list">
+              <li>Árbol digital completo</li>
+              <li>Línea de tiempo familiar</li>
+              <li>Informe de ascendencia</li>
+            </ul>
+            <a href="#contacto" class="btn btn--ghost" data-section="contacto">Consultar ahora →</a>
+          </div>
+          <div class="card reveal-item">
+            <div class="card__icon">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="30" fill="var(--bg)" stroke="var(--primary)" stroke-width="1.5"/>
+                <rect x="16" y="12" width="32" height="40" rx="3" fill="white" stroke="var(--primary)" stroke-width="1.5"/>
+                <line x1="22" y1="22" x2="42" y2="22" stroke="var(--primary)" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="22" y1="28" x2="42" y2="28" stroke="var(--primary)" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="22" y1="34" x2="36" y2="34" stroke="var(--primary)" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="39" cy="42" r="6" fill="var(--primary)" opacity="0.85"/>
+                <path d="M36.5 42 L38.5 44 L42 40.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Informes Genealógicos</h3>
+            <p class="card__desc">Elaboramos informes profesionales y personalizados sobre tu historia familiar para uso legal o personal.</p>
+            <ul class="card__list">
+              <li>Informes para ciudadanía</li>
+              <li>Historia familiar escrita</li>
+              <li>Documentación apostillada</li>
+            </ul>
+            <a href="#contacto" class="btn btn--ghost" data-section="contacto">Consultar ahora →</a>
+          </div>
+          <div class="card reveal-item">
+            <div class="card__icon">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="30" fill="var(--bg)" stroke="var(--primary)" stroke-width="1.5"/>
+                <rect x="20" y="28" width="24" height="22" rx="2.5" fill="white" stroke="var(--primary)" stroke-width="1.5"/>
+                <path d="M26 28 L26 24 Q26 15 32 15 Q38 15 38 24 L38 28" stroke="var(--primary-dark)" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <circle cx="32" cy="38" r="3.5" fill="var(--primary-dark)"/>
+                <line x1="32" y1="41.5" x2="32" y2="46" stroke="var(--primary-dark)" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Gestión de Documentos</h3>
+            <p class="card__desc">Gestionamos la obtención, legalización y apostilla de toda la documentación necesaria para tus trámites.</p>
+            <ul class="card__list">
+              <li>Legalización y apostilla</li>
+              <li>Traducciones juradas</li>
+              <li>Armado de carpeta consular</li>
+            </ul>
+            <a href="#contacto" class="btn btn--ghost" data-section="contacto">Consultar ahora →</a>
+          </div>
+        </div>
+        <div class="section__cta">
+          <a href="#contacto" class="btn btn--primary btn--lg" data-section="contacto">Iniciar mi búsqueda genealógica</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CIUDADANÍAS ===== -->
+    <section data-section="ciudadanias" class="section section--ciudadanias" id="section-ciudadanias">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__label">Ciudadanías Europeas y más</p>
+          <h2 class="section__title">Tu pasaporte al mundo</h2>
+          <p class="section__desc">Gestionamos ciudadanías en 8 países. Seleccioná tu origen y conocé cómo podemos ayudarte.</p>
+        </div>
+        <div class="filter-tabs" id="ciudadania-tabs">
+          <button class="filter-tab active" data-ciudadania="italiana">🇮🇹 Italiana</button>
+          <button class="filter-tab" data-ciudadania="espanola">🇪🇸 Española</button>
+          <button class="filter-tab" data-ciudadania="alemana">🇩🇪 Alemana</button>
+          <button class="filter-tab" data-ciudadania="croata">🇭🇷 Croata</button>
+          <button class="filter-tab" data-ciudadania="polaca">🇵🇱 Polaca</button>
+          <button class="filter-tab" data-ciudadania="francesa">🇫🇷 Francesa</button>
+          <button class="filter-tab" data-ciudadania="portuguesa">🇵🇹 Portuguesa</button>
+          <button class="filter-tab" data-ciudadania="argentina">🇦🇷 Argentina</button>
+        </div>
+        <div class="panels-wrap">
+
+          <div class="panel active" data-panel="italiana">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇮🇹</div>
+                <h3>Ciudadanía Italiana</h3>
+                <p>Italia reconoce el <em>jus sanguinis</em> sin límite de generaciones. Accedé al pasaporte europeo y circulación libre en todos los países Schengen.</p>
+                <ul class="check-list">
+                  <li>Búsqueda de actas en archivos italianos</li>
+                  <li>Verificación de línea de descendencia</li>
+                  <li>Armado de carpeta consular completa</li>
+                  <li>Coordinación con el consulado</li>
+                  <li>Traducción jurada de documentos</li>
+                  <li>Gestión de apostilla</li>
+                  <li>Inscripción en el A.I.R.E.</li>
+                  <li>Inscripción en el Fast It</li>
+                  <li>Juicios por vía materna en Italia</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>⏱ Tiempo estimado</h4>
+                  <p>12 a 24 meses según el consulado y la complejidad del caso.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>📋 Vías disponibles</h4>
+                  <p>Vía paterna · Vía materna · Juicio de inconstitucionalidad en Italia</p>
+                </div>
+                <div class="detail-card">
+                  <h4>✈️ Beneficio principal</h4>
+                  <p>Pasaporte UE con libre circulación en 27 países europeos y más de 180 destinos sin visa.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi caso →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" data-panel="espanola">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇪🇸</div>
+                <h3>Ciudadanía Española</h3>
+                <p>La Ley de Memoria Democrática abrió una vía especial para nietos y bisnietos de exiliados españoles. También tramitamos por descendencia directa.</p>
+                <ul class="check-list">
+                  <li>Tramitación por Ley de Memoria Democrática</li>
+                  <li>Ciudadanía para nietos de exiliados</li>
+                  <li>Expediente consular completo</li>
+                  <li>Búsqueda de actas en España</li>
+                  <li>Armado y revisión de carpeta</li>
+                  <li>Inscripción de menores por Cód. Civil</li>
+                  <li>Solicitud de turnos para pasaporte</li>
+                  <li>Solicitud de residencia por arraigo</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>⚖️ Vías principales</h4>
+                  <p>Ley de Memoria Democrática · Descendencia directa · Código Civil</p>
+                </div>
+                <div class="detail-card">
+                  <h4>👨‍👩‍👧 Beneficiarios</h4>
+                  <p>Hijos y nietos de españoles exiliados entre 1936 y 1955. También por descendencia directa.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>✈️ Beneficio principal</h4>
+                  <p>Pasaporte UE con acceso libre a Europa y beneficios como ciudadano europeo.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi caso →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" data-panel="alemana">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇩🇪</div>
+                <h3>Ciudadanía Alemana</h3>
+                <p>Alemania reconoce el derecho a recuperar la ciudadanía para descendientes de víctimas del nazismo (Art. 116 GG) y por jus sanguinis.</p>
+                <ul class="check-list">
+                  <li>Solicitud por descendencia (jus sanguinis)</li>
+                  <li>Recuperación Art. 116 GG — víctimas del nazismo</li>
+                  <li>Tramitación ante el BVA Colonia</li>
+                  <li>Búsqueda de actas en archivos alemanes</li>
+                  <li>Asesoramiento para solicitud de pasaporte</li>
+                  <li>Renovación de pasaporte alemán</li>
+                  <li>Armado y revisión de carpeta</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>📜 Marco legal</h4>
+                  <p>Art. 116 GG · Ley de Ciudadanía Alemana (StAG) · Persecución 1933–1945</p>
+                </div>
+                <div class="detail-card">
+                  <h4>🏛 Organismo competente</h4>
+                  <p>Bundesverwaltungsamt (BVA) en Colonia. Tramitación desde Argentina sin viajar.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>✈️ Beneficio principal</h4>
+                  <p>Pasaporte de los más poderosos del mundo. Acceso sin visa a más de 190 países.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi caso →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" data-panel="croata">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇭🇷</div>
+                <h3>Ciudadanía Croata</h3>
+                <p>Croacia es miembro de la UE desde 2013. Miles de familias latinoamericanas tienen raíces en Dalmacia, Eslavonia e Istria.</p>
+                <ul class="check-list">
+                  <li>Búsqueda en archivos croatas y regionales</li>
+                  <li>Registro de Nacimiento en Croacia</li>
+                  <li>Registro de Matrimonio en Croacia</li>
+                  <li>Tramitación ante Ministerio del Interior croata</li>
+                  <li>Búsqueda de actas para ciudadanía</li>
+                  <li>Armado y revisión de carpeta</li>
+                  <li>Solicitud de turnos para pasaporte</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>🗺 Regiones de origen</h4>
+                  <p>Dalmacia · Eslavonia · Istria · Slavonski Brod · Split</p>
+                </div>
+                <div class="detail-card">
+                  <h4>📋 Registro civil</h4>
+                  <p>Inscripción de nacimiento y matrimonio ante autoridades croatas desde Argentina.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>✈️ Beneficio principal</h4>
+                  <p>Pasaporte UE. Libre circulación en toda Europa. Zona Schengen desde enero 2023.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi caso →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" data-panel="polaca">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇵🇱</div>
+                <h3>Ciudadanía Polaca</h3>
+                <p>Polonia tiene una gran comunidad en Argentina. La ciudadanía se transmite hasta 3ª generación sin pérdida automática, incluyendo comunidades judías.</p>
+                <ul class="check-list">
+                  <li>Búsqueda en archivos polacos y judíos</li>
+                  <li>Solicitud por descendencia (jus sanguinis)</li>
+                  <li>Tramitación ante Voivoda</li>
+                  <li>Traducción jurada al polaco</li>
+                  <li>Búsqueda de actas para ciudadanía</li>
+                  <li>Armado y revisión de carpeta</li>
+                  <li>Solicitud de turnos para pasaporte</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>👨‍👩‍👧 Alcance generacional</h4>
+                  <p>Hasta 3ª generación sin pérdida automática. Incluye comunidades judías polacas.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>🏛 Organismo competente</h4>
+                  <p>Voivoda (Gouverneur Regional) · Embajada de Polonia en Argentina</p>
+                </div>
+                <div class="detail-card">
+                  <h4>✈️ Beneficio principal</h4>
+                  <p>Pasaporte UE. Libre circulación en Europa. Derecho a residir y trabajar en la UE.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi caso →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" data-panel="francesa">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇫🇷</div>
+                <h3>Ciudadanía Francesa</h3>
+                <p>Francia reconoce la ciudadanía por jus sanguinis sin límite de generaciones, siempre que no haya habido ruptura en la cadena de transmisión.</p>
+                <ul class="check-list">
+                  <li>Solicitud por descendencia (jus sanguinis)</li>
+                  <li>Solicitud por matrimonio con ciudadano francés</li>
+                  <li>Declaración de reconocimiento de ciudadanía</li>
+                  <li>Búsqueda de actas francesas</li>
+                  <li>Armado y revisión de carpeta</li>
+                  <li>Coordinación con consulado francés</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>📜 Vías disponibles</h4>
+                  <p>Jus sanguinis · Por matrimonio · Declaración de reconocimiento</p>
+                </div>
+                <div class="detail-card">
+                  <h4>👨‍👩‍👧 Sin límite generacional</h4>
+                  <p>No hay límite de generaciones si la cadena de transmisión se mantuvo sin interrupción.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>✈️ Beneficio principal</h4>
+                  <p>Pasaporte francés. Libre circulación UE y acceso a servicios europeos de primer nivel.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi caso →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" data-panel="portuguesa">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇵🇹</div>
+                <h3>Ciudadanía Portuguesa (Sefardí)</h3>
+                <p>Portugal ofrece ciudadanía a descendientes de judíos sefardíes y a descendientes de portugueses. Alto nivel de flexibilidad en la tramitación.</p>
+                <ul class="check-list">
+                  <li>Solicitud por descendencia sefardí</li>
+                  <li>Solicitud por descendencia de portugueses</li>
+                  <li>Solicitud de ciudadanía por matrimonio</li>
+                  <li>Solicitud de ciudadanía por residencia</li>
+                  <li>Búsqueda de actas para ciudadanía</li>
+                  <li>Armado y revisión de carpeta</li>
+                  <li>Solicitud de turnos para pasaporte</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>📜 Vías disponibles</h4>
+                  <p>Sefardí · Descendencia · Matrimonio · Residencia</p>
+                </div>
+                <div class="detail-card">
+                  <h4>🌟 Alta flexibilidad</h4>
+                  <p>Portugal es uno de los países con mayor facilidad para obtener ciudadanía europea.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>✈️ Beneficio principal</h4>
+                  <p>Pasaporte UE + zona Schengen. Acceso sin visa a más de 180 destinos.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi caso →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" data-panel="argentina">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇦🇷</div>
+                <h3>Ciudadanía Argentina</h3>
+                <p>Gestionamos la ciudadanía argentina por opción y naturalización, así como residencias temporarias y permanentes para extranjeros.</p>
+                <ul class="check-list">
+                  <li>Solicitud de ciudadanía por opción</li>
+                  <li>Solicitud de ciudadanía por naturalización</li>
+                  <li>Solicitud de residencia temporaria</li>
+                  <li>Inscripción en Registro Civil argentino</li>
+                  <li>DNI desde el exterior</li>
+                  <li>Trámites ante RENAPER</li>
+                  <li>Búsqueda de actas para ciudadanía</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>📋 Vías disponibles</h4>
+                  <p>Por opción · Por naturalización · Por residencia · Hijos de argentinos nacidos en exterior</p>
+                </div>
+                <div class="detail-card">
+                  <h4>🏛 Organismos competentes</h4>
+                  <p>Registro Civil · RENAPER · Ministerio del Interior de Argentina</p>
+                </div>
+                <div class="detail-card">
+                  <h4>🌎 Beneficio principal</h4>
+                  <p>Ciudadanía MERCOSUR con movilidad regional y acceso al mercado laboral regional.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi caso →</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== VISAS ===== -->
+    <section data-section="visas" class="section section--visas" id="section-visas">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__label">Trámites de visado</p>
+          <h2 class="section__title">Visas Internacionales</h2>
+          <p class="section__desc">Te acompañamos en el proceso de obtención de visas para estudiar, trabajar o vivir en el exterior.</p>
+        </div>
+        <div class="filter-tabs" id="visa-tabs">
+          <button class="filter-tab active" data-visa="espana">🇪🇸 España</button>
+          <button class="filter-tab" data-visa="eeuu">🇺🇸 EE.UU.</button>
+          <button class="filter-tab" data-visa="canada">🇨🇦 Canadá</button>
+          <button class="filter-tab" data-visa="australia">🇦🇺 Australia</button>
+          <button class="filter-tab" data-visa="aupair">👨‍👩‍👧 Au Pair</button>
+        </div>
+        <div class="panels-wrap">
+
+          <div class="panel active" data-visa-panel="espana">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇪🇸</div>
+                <h3>Visas para España</h3>
+                <p>España ofrece múltiples opciones para vivir, estudiar y trabajar legalmente. Gestionamos todas las categorías disponibles.</p>
+                <ul class="check-list">
+                  <li>Visa de Estudios y Estancia Larga Duración</li>
+                  <li>Visa de Nómade Digital</li>
+                  <li>Visa de Residencia No Lucrativa</li>
+                  <li>Visa Trabajo por Cuenta Propia</li>
+                  <li>Visa Trabajo por Cuenta Ajena</li>
+                  <li>Visa por Reunificación Familiar</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>💻 Nómada Digital</h4>
+                  <p>Para trabajadores remotos con ingresos del exterior. Permiso de residencia de 1 año renovable.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>🏠 Residencia No Lucrativa</h4>
+                  <p>Para quienes pueden vivir sin trabajar en España, con ingresos propios o pasivos.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>👔 Visas laborales</h4>
+                  <p>Por cuenta propia (autónomos) y por cuenta ajena (empleados). Incluye reunificación familiar.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi visa →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" data-visa-panel="eeuu">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇺🇸</div>
+                <h3>Visas para EE.UU.</h3>
+                <p>Estados Unidos tiene múltiples categorías de visa para turismo, estudio, trabajo e inversión. Te ayudamos a identificar la correcta y gestionar el proceso.</p>
+                <ul class="check-list">
+                  <li>Visa B1/B2 (Visita, Turista, Negocio)</li>
+                  <li>Visa C (de Tránsito)</li>
+                  <li>Visa Working Holiday</li>
+                  <li>Visa F/M (Estudio)</li>
+                  <li>Visa J (Intercambio)</li>
+                  <li>Visa E (Inversor)</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>🎓 Visas de estudio</h4>
+                  <p>F-1 para estudios académicos, M-1 para estudios vocacionales. Incluye trabajo part-time.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>💼 Visas de trabajo</h4>
+                  <p>J (intercambio cultural), E (inversores). Proceso complejo que requiere asesoramiento experto.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>✈️ Turismo y negocios</h4>
+                  <p>B1/B2 hasta 6 meses. Asesoramiento completo para maximizar posibilidades de aprobación.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi visa →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" data-visa-panel="canada">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇨🇦</div>
+                <h3>Visas para Canadá</h3>
+                <p>Canadá es uno de los destinos más buscados para emigrar. Gestionamos visas de turismo y estudio como primer paso hacia la residencia.</p>
+                <ul class="check-list">
+                  <li>Visa Turista (TRV – Temporary Resident Visa)</li>
+                  <li>Visa de Estudio (Study Permit)</li>
+                  <li>Super Visa para padres y abuelos</li>
+                  <li>Asesoramiento en Express Entry</li>
+                  <li>Evaluación de perfil migratorio</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>📚 Study Permit</h4>
+                  <p>Estudiá en instituciones designadas y trabajá hasta 20h semanales. Puerta de entrada a la residencia.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>👴 Super Visa</h4>
+                  <p>Para padres y abuelos de ciudadanos o residentes canadienses. Estadía de hasta 2 años.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>🏠 Camino a la residencia</h4>
+                  <p>Te orientamos sobre los pasos para avanzar hacia la residencia permanente en Canadá.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi visa →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" data-visa-panel="australia">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">🇦🇺</div>
+                <h3>Visas para Australia</h3>
+                <p>Australia atrae cada año a miles de jóvenes latinoamericanos. El Working Holiday es una de las opciones más populares para vivir una experiencia única.</p>
+                <ul class="check-list">
+                  <li>Visa Turista (eVisitor / ETA)</li>
+                  <li>Visa de Estudio (Student Visa 500)</li>
+                  <li>Working Holiday Visa (Subclass 417)</li>
+                  <li>Work &amp; Holiday Visa (Subclass 462)</li>
+                  <li>Asesoramiento en renovación y extensión</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>🌏 Working Holiday 417</h4>
+                  <p>Trabajá y viajá hasta 12 meses. Renovable a 2do y 3er año si hacés trabajo regional.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>🎓 Student Visa 500</h4>
+                  <p>Estudiá en universidades australianas. Permiso de trabajo de hasta 48h quincenales.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>🏄 Experiencia única</h4>
+                  <p>Australia combina calidad de vida, inglés, naturaleza y oportunidades laborales excepcionales.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar mi visa →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" data-visa-panel="aupair">
+            <div class="panel-grid">
+              <div class="panel__info">
+                <div class="panel__flag">👨‍👩‍👧</div>
+                <h3>Programa Au Pair</h3>
+                <p>El programa Au Pair te permite vivir con una familia anfitriona en Europa o EE.UU., aprender el idioma y recibir una asignación mensual a cambio de cuidar niños.</p>
+                <ul class="check-list">
+                  <li>Au Pair en Alemania</li>
+                  <li>Au Pair en Francia</li>
+                  <li>Au Pair en Estados Unidos</li>
+                  <li>Au Pair en Países Bajos</li>
+                  <li>Au Pair en Bélgica</li>
+                  <li>Au Pair en Irlanda</li>
+                  <li>Au Pair en Austria</li>
+                  <li>Au Pair en España</li>
+                  <li>Au Pair en Italia</li>
+                </ul>
+              </div>
+              <div class="panel__details">
+                <div class="detail-card">
+                  <h4>🏠 Qué incluye</h4>
+                  <p>Alojamiento · Comidas · Asignación mensual · Clases de idioma · Días libres</p>
+                </div>
+                <div class="detail-card">
+                  <h4>📋 Perfil requerido</h4>
+                  <p>18 a 30 años, sin hijos, experiencia con niños, motivación para aprender el idioma del país anfitrión.</p>
+                </div>
+                <div class="detail-card">
+                  <h4>🌍 9 destinos disponibles</h4>
+                  <p>Alemania, Francia, EE.UU., Países Bajos, Bélgica, Irlanda, Austria, España e Italia.</p>
+                </div>
+                <a href="#contacto" class="btn btn--primary" data-section="contacto">Consultar Au Pair →</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section data-section="contacto" class="section section--contacto" id="section-contacto">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__label">Hablemos</p>
+          <h2 class="section__title">Contactanos</h2>
+          <p class="section__desc">Contanos tu caso y te asesoramos sin cargo. Estamos para ayudarte a encontrar el mejor camino.</p>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-sidebar">
+            <div class="contact-card reveal-item">
+              <div class="contact-card__icon">📱</div>
+              <div class="contact-card__content">
+                <h4>WhatsApp</h4>
+                <a href="https://wa.me/5491160200523" target="_blank" rel="noopener">+54 9 11 6020-0523</a>
+                <p>Lunes a Viernes 9:00–18:00</p>
+              </div>
+            </div>
+            <div class="contact-card reveal-item">
+              <div class="contact-card__icon">👩‍⚖️</div>
+              <div class="contact-card__content">
+                <h4>Fundadoras</h4>
+                <p><strong>Maria Fernanda Blasi</strong></p>
+                <p><strong>Maria Jose Quintero</strong></p>
+              </div>
+            </div>
+            <div class="contact-card reveal-item">
+              <div class="contact-card__icon">📅</div>
+              <div class="contact-card__content">
+                <h4>Trayectoria</h4>
+                <p>Desde 23 de septiembre de 2022</p>
+                <p>+2 años de experiencia</p>
+              </div>
+            </div>
+            <div class="contact-card reveal-item">
+              <div class="contact-card__icon">🌍</div>
+              <div class="contact-card__content">
+                <h4>Alcance</h4>
+                <p>Atención 100% remota</p>
+                <p>Clientes en todo el mundo</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nombre">Nombre completo *</label>
+                  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                  <span class="form-error">Por favor ingresá tu nombre</span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                  <span class="form-error">Ingresá un email válido</span>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="telefono">Teléfono</label>
+                  <input type="tel" id="telefono" name="telefono" placeholder="+54 9 11 0000-0000">
+                </div>
+                <div class="form-group">
+                  <label for="servicio">Servicio de interés *</label>
+                  <select id="servicio" name="servicio" required>
+                    <option value="">Seleccioná un servicio</option>
+                    <optgroup label="Genealogía">
+                      <option value="busqueda-actas">Búsqueda de Actas</option>
+                      <option value="arbol-genealogico">Árbol Genealógico</option>
+                      <option value="informe-genealogico">Informe Genealógico</option>
+                    </optgroup>
+                    <optgroup label="Ciudadanías">
+                      <option value="ciudadania-italiana">Ciudadanía Italiana</option>
+                      <option value="ciudadania-espanola">Ciudadanía Española</option>
+                      <option value="ciudadania-alemana">Ciudadanía Alemana</option>
+                      <option value="ciudadania-croata">Ciudadanía Croata</option>
+                      <option value="ciudadania-polaca">Ciudadanía Polaca</option>
+                      <option value="ciudadania-francesa">Ciudadanía Francesa</option>
+                      <option value="ciudadania-portuguesa">Ciudadanía Portuguesa</option>
+                      <option value="ciudadania-argentina">Ciudadanía Argentina</option>
+                    </optgroup>
+                    <optgroup label="Visas">
+                      <option value="visa-espana">Visa España</option>
+                      <option value="visa-eeuu">Visa EE.UU.</option>
+                      <option value="visa-canada">Visa Canadá</option>
+                      <option value="visa-australia">Visa Australia</option>
+                      <option value="aupair">Au Pair</option>
+                    </optgroup>
+                  </select>
+                  <span class="form-error">Seleccioná un servicio</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="mensaje">Contanos tu caso *</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Describí brevemente tu situación: de dónde son tus antepasados, qué ciudadanía o trámite te interesa, etc." required></textarea>
+                <span class="form-error">Por favor escribí tu consulta</span>
+              </div>
+              <button type="submit" class="btn btn--primary btn--lg btn--full">Enviar consulta</button>
+              <div class="form-success" id="formSuccess">
+                <div class="form-success__icon">✓</div>
+                <h3>¡Consulta enviada!</h3>
+                <p>Recibimos tu mensaje. Nos pondremos en contacto a la brevedad por WhatsApp o email.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== TESTIMONIOS (siempre visible) ===== -->
+  <section class="section section--testimonios" id="testimonios">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">Lo que dicen nuestros clientes</p>
+        <h2 class="section__title">Testimonios</h2>
+      </div>
+      <div class="testimonios-grid">
+        <div class="testimonio-card">
+          <div class="testimonio__stars">★★★★★</div>
+          <p class="testimonio__text">"Gracias a Tus Orígenes x el Mundo pude obtener mi ciudadanía italiana en tiempo récord. El acompañamiento fue increíble de principio a fin."</p>
+          <div class="testimonio__author">
+            <div class="testimonio__avatar">MG</div>
+            <div>
+              <strong>Martina G.</strong>
+              <small>Ciudadanía Italiana · Buenos Aires</small>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio-card">
+          <div class="testimonio__stars">★★★★★</div>
+          <p class="testimonio__text">"Pensé que recuperar mi ciudadanía española era imposible. Ellas encontraron todos los documentos y armaron la carpeta perfecta. ¡Mil gracias!"</p>
+          <div class="testimonio__author">
+            <div class="testimonio__avatar">CR</div>
+            <div>
+              <strong>Carlos R.</strong>
+              <small>Ciudadanía Española · Córdoba</small>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio-card">
+          <div class="testimonio__stars">★★★★★</div>
+          <p class="testimonio__text">"El equipo de TOXM me ayudó a encontrar mis raíces croatas y gestionar todo el proceso. Profesionales, empáticas y súper organizadas."</p>
+          <div class="testimonio__author">
+            <div class="testimonio__avatar">LP</div>
+            <div>
+              <strong>Laura P.</strong>
+              <small>Ciudadanía Croata · Rosario</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col footer__col--brand">
+          <div class="footer__logo">
+            <img src="img/logo.png" alt="Tus Orígenes x el Mundo" class="logo-circular logo-circular--footer">
+            <div>
+              <span class="footer__logo-name">Tus Orígenes</span>
+              <span class="footer__logo-sub">x el Mundo</span>
+            </div>
+          </div>
+          <p>Especialistas en genealogía, ciudadanías europeas y visas internacionales. Acompañamos a familias a descubrir sus raíces y acceder a sus derechos.</p>
+          <a href="https://wa.me/5491160200523" class="btn btn--whatsapp" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escribinos por WhatsApp
+          </a>
+        </div>
+        <div class="footer__col">
+          <h5>Genealogía</h5>
+          <ul>
+            <li><a href="#genealogia" data-section="genealogia">Búsqueda de Actas</a></li>
+            <li><a href="#genealogia" data-section="genealogia">Árbol Genealógico</a></li>
+            <li><a href="#genealogia" data-section="genealogia">Informes Genealógicos</a></li>
+            <li><a href="#genealogia" data-section="genealogia">Gestión de Documentos</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Ciudadanías</h5>
+          <ul>
+            <li><a href="#ciudadanias" data-section="ciudadanias" data-ciudadania="italiana">🇮🇹 Italiana</a></li>
+            <li><a href="#ciudadanias" data-section="ciudadanias" data-ciudadania="espanola">🇪🇸 Española</a></li>
+            <li><a href="#ciudadanias" data-section="ciudadanias" data-ciudadania="alemana">🇩🇪 Alemana</a></li>
+            <li><a href="#ciudadanias" data-section="ciudadanias" data-ciudadania="croata">🇭🇷 Croata</a></li>
+            <li><a href="#ciudadanias" data-section="ciudadanias" data-ciudadania="polaca">🇵🇱 Polaca</a></li>
+            <li><a href="#ciudadanias" data-section="ciudadanias" data-ciudadania="francesa">🇫🇷 Francesa</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Visas</h5>
+          <ul>
+            <li><a href="#visas" data-section="visas" data-visa="espana">🇪🇸 España</a></li>
+            <li><a href="#visas" data-section="visas" data-visa="eeuu">🇺🇸 EE.UU.</a></li>
+            <li><a href="#visas" data-section="visas" data-visa="canada">🇨🇦 Canadá</a></li>
+            <li><a href="#visas" data-section="visas" data-visa="australia">🇦🇺 Australia</a></li>
+            <li><a href="#visas" data-section="visas" data-visa="aupair">👨‍👩‍👧 Au Pair</a></li>
+          </ul>
+          <h5 class="footer__col-subtitle">Equipo</h5>
+          <ul>
+            <li>Maria Fernanda Blasi</li>
+            <li>Maria Jose Quintero</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2024 Tus Orígenes x el Mundo · Genealogía y Ciudadanías · Todos los derechos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/5491160200523" class="wa-fab" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-fab__tooltip">¿Hablamos?</span>
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

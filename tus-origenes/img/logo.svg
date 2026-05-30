@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <!-- Top arc text path -->
+    <path id="topArc" d="M 40,250 A 210,210 0 0,1 460,250"/>
+    <!-- Bottom arc text path (counter-clockwise so text appears inverted from outside) -->
+    <path id="botArc" d="M 40,250 A 210,210 0 0,0 460,250"/>
+    <!-- Clip inner circle -->
+    <clipPath id="innerClip">
+      <circle cx="250" cy="250" r="194"/>
+    </clipPath>
+  </defs>
+
+  <!-- OUTER LIME-GREEN RING -->
+  <circle cx="250" cy="250" r="228" fill="#D2E28B"/>
+  <circle cx="250" cy="250" r="195" fill="white"/>
+
+  <!-- TOP ARC TEXT: TUS ORIGENES X EL MUNDO -->
+  <text fill="#709248" font-size="17" letter-spacing="8" font-family="Georgia, 'Baskerville Old Face', serif">
+    <textPath href="#topArc" startOffset="8%">TUS ORIGENES X EL MUNDO</textPath>
+  </text>
+
+  <!-- BOTTOM ARC TEXT: GENEALOGIA Y CIUDADANIAS (inverted) -->
+  <text fill="#709248" font-size="16" letter-spacing="5.5" font-family="Georgia, 'Baskerville Old Face', serif">
+    <textPath href="#botArc" startOffset="10%">GENEALOGIA Y CIUDADANIAS</textPath>
+  </text>
+
+  <!-- ALL TREE CONTENT CLIPPED -->
+  <g clip-path="url(#innerClip)">
+
+    <!-- ===== BRANCHES ===== -->
+    <g stroke="#709248" stroke-linecap="round" stroke-linejoin="round">
+
+      <!-- Main trunk up to globe -->
+      <path d="M 250,278 C 250,265 250,248 250,210" stroke-width="4.5"/>
+
+      <!-- Primary left branch -->
+      <path d="M 250,258 C 232,246 205,225 162,188" stroke-width="4"/>
+      <!-- Primary right branch -->
+      <path d="M 250,258 C 268,246 295,225 338,188" stroke-width="4"/>
+
+      <!-- Upper left branch -->
+      <path d="M 250,228 C 237,215 218,198 198,178" stroke-width="3"/>
+      <!-- Upper right branch -->
+      <path d="M 250,228 C 263,215 282,198 302,178" stroke-width="3"/>
+
+      <!-- Top center branches -->
+      <path d="M 250,210 C 247,192 248,172 246,152" stroke-width="2.8"/>
+      <path d="M 250,210 C 236,195 222,178 205,158" stroke-width="2.4"/>
+      <path d="M 250,210 C 264,195 278,178 295,158" stroke-width="2.4"/>
+
+      <!-- Far left branches -->
+      <path d="M 196,202 C 178,190 155,172 130,152" stroke-width="2.2"/>
+      <path d="M 174,192 C 155,178 132,160 108,140" stroke-width="2"/>
+      <path d="M 152,178 C 132,164 110,148 88,130" stroke-width="1.8"/>
+
+      <!-- Far right branches -->
+      <path d="M 304,202 C 322,190 345,172 370,152" stroke-width="2.2"/>
+      <path d="M 326,192 C 345,178 368,160 392,140" stroke-width="2"/>
+      <path d="M 348,178 C 368,164 390,148 412,130" stroke-width="1.8"/>
+
+      <!-- Extra left sub-branches -->
+      <path d="M 126,158 C 108,145 90,130 72,112" stroke-width="1.5"/>
+      <path d="M 148,168 C 132,155 115,140 98,122" stroke-width="1.5"/>
+
+      <!-- Extra right sub-branches -->
+      <path d="M 374,158 C 392,145 410,130 428,112" stroke-width="1.5"/>
+      <path d="M 352,168 C 368,155 385,140 402,122" stroke-width="1.5"/>
+
+      <!-- Fine terminal branches -->
+      <path d="M 228,162 C 218,150 210,136 202,120" stroke-width="1.4"/>
+      <path d="M 244,152 C 238,138 234,122 230,108" stroke-width="1.2"/>
+      <path d="M 272,162 C 282,150 290,136 298,120" stroke-width="1.4"/>
+      <path d="M 256,152 C 262,138 266,122 270,108" stroke-width="1.2"/>
+    </g>
+
+    <!-- ===== LEAVES (individual leaf outlines) ===== -->
+    <g stroke="#709248" stroke-width="1.1" stroke-linecap="round">
+
+      <!-- FAR LEFT CLUSTER -->
+      <ellipse cx="70" cy="110" rx="11" ry="5.5" transform="rotate(-55 70 110)"/>
+      <ellipse cx="82" cy="100" rx="10" ry="5" transform="rotate(-45 82 100)"/>
+      <ellipse cx="62" cy="122" rx="10" ry="5" transform="rotate(-65 62 122)"/>
+      <ellipse cx="56" cy="112" rx="9" ry="4.5" transform="rotate(-40 56 112)"/>
+      <ellipse cx="78" cy="118" rx="9" ry="4.5" transform="rotate(-58 78 118)"/>
+      <ellipse cx="90" cy="108" rx="8" ry="4" transform="rotate(-48 90 108)"/>
+      <ellipse cx="68" cy="128" rx="8" ry="4" transform="rotate(-70 68 128)"/>
+      <ellipse cx="96" cy="120" rx="8" ry="4" transform="rotate(-35 96 120)"/>
+
+      <!-- UPPER LEFT CLUSTER -->
+      <ellipse cx="100" cy="130" rx="11" ry="5.5" transform="rotate(-52 100 130)"/>
+      <ellipse cx="112" cy="118" rx="10" ry="5" transform="rotate(-42 112 118)"/>
+      <ellipse cx="92" cy="142" rx="10" ry="5" transform="rotate(-62 92 142)"/>
+      <ellipse cx="124" cy="128" rx="9" ry="4.5" transform="rotate(-36 124 128)"/>
+      <ellipse cx="108" cy="142" rx="9" ry="4.5" transform="rotate(-56 108 142)"/>
+      <ellipse cx="118" cy="150" rx="8" ry="4" transform="rotate(-46 118 150)"/>
+      <ellipse cx="130" cy="140" rx="8" ry="4" transform="rotate(-32 130 140)"/>
+
+      <!-- LEFT MID CLUSTER -->
+      <ellipse cx="135" cy="148" rx="11" ry="5.5" transform="rotate(-46 135 148)"/>
+      <ellipse cx="148" cy="138" rx="10" ry="5" transform="rotate(-36 148 138)"/>
+      <ellipse cx="124" cy="160" rx="10" ry="5" transform="rotate(-56 124 160)"/>
+      <ellipse cx="160" cy="148" rx="9" ry="4.5" transform="rotate(-28 160 148)"/>
+      <ellipse cx="148" cy="160" rx="9" ry="4.5" transform="rotate(-50 148 160)"/>
+      <ellipse cx="165" cy="158" rx="8" ry="4" transform="rotate(-22 165 158)"/>
+      <ellipse cx="136" cy="165" rx="8" ry="4" transform="rotate(-62 136 165)"/>
+
+      <!-- UPPER LEFT MID -->
+      <ellipse cx="192" cy="172" rx="11" ry="5.5" transform="rotate(-28 192 172)"/>
+      <ellipse cx="180" cy="160" rx="10" ry="5" transform="rotate(-40 180 160)"/>
+      <ellipse cx="174" cy="175" rx="9" ry="4.5" transform="rotate(-18 174 175)"/>
+      <ellipse cx="198" cy="160" rx="9" ry="4.5" transform="rotate(-36 198 160)"/>
+      <ellipse cx="188" cy="150" rx="9" ry="4.5" transform="rotate(-25 188 150)"/>
+      <ellipse cx="205" cy="170" rx="8" ry="4" transform="rotate(-12 205 170)"/>
+
+      <!-- TOP CENTER LEFT -->
+      <ellipse cx="220" cy="148" rx="11" ry="5.5" transform="rotate(-18 220 148)"/>
+      <ellipse cx="208" cy="136" rx="10" ry="5" transform="rotate(-28 208 136)"/>
+      <ellipse cx="228" cy="132" rx="10" ry="5" transform="rotate(-10 228 132)"/>
+      <ellipse cx="216" cy="120" rx="9" ry="4.5" transform="rotate(-20 216 120)"/>
+      <ellipse cx="230" cy="110" rx="9" ry="4.5" transform="rotate(-8 230 110)"/>
+      <ellipse cx="236" cy="96" rx="8" ry="4.5" transform="rotate(-5 236 96)"/>
+
+      <!-- TOP CENTER -->
+      <ellipse cx="246" cy="80" rx="9" ry="4.5" transform="rotate(0 246 80)"/>
+      <ellipse cx="254" cy="82" rx="9" ry="4.5" transform="rotate(4 254 82)"/>
+      <ellipse cx="248" cy="96" rx="8" ry="4" transform="rotate(-3 248 96)"/>
+      <ellipse cx="260" cy="100" rx="9" ry="4.5" transform="rotate(8 260 100)"/>
+      <ellipse cx="240" cy="114" rx="8" ry="4" transform="rotate(-14 240 114)"/>
+      <ellipse cx="258" cy="110" rx="8" ry="4" transform="rotate(6 258 110)"/>
+
+      <!-- TOP CENTER RIGHT -->
+      <ellipse cx="280" cy="148" rx="11" ry="5.5" transform="rotate(18 280 148)"/>
+      <ellipse cx="292" cy="136" rx="10" ry="5" transform="rotate(28 292 136)"/>
+      <ellipse cx="272" cy="132" rx="10" ry="5" transform="rotate(10 272 132)"/>
+      <ellipse cx="284" cy="120" rx="9" ry="4.5" transform="rotate(20 284 120)"/>
+      <ellipse cx="270" cy="110" rx="9" ry="4.5" transform="rotate(8 270 110)"/>
+      <ellipse cx="264" cy="96" rx="8" ry="4.5" transform="rotate(5 264 96)"/>
+
+      <!-- UPPER RIGHT MID -->
+      <ellipse cx="308" cy="172" rx="11" ry="5.5" transform="rotate(28 308 172)"/>
+      <ellipse cx="320" cy="160" rx="10" ry="5" transform="rotate(40 320 160)"/>
+      <ellipse cx="326" cy="175" rx="9" ry="4.5" transform="rotate(18 326 175)"/>
+      <ellipse cx="302" cy="160" rx="9" ry="4.5" transform="rotate(36 302 160)"/>
+      <ellipse cx="312" cy="150" rx="9" ry="4.5" transform="rotate(25 312 150)"/>
+      <ellipse cx="295" cy="170" rx="8" ry="4" transform="rotate(12 295 170)"/>
+
+      <!-- RIGHT MID CLUSTER -->
+      <ellipse cx="365" cy="148" rx="11" ry="5.5" transform="rotate(46 365 148)"/>
+      <ellipse cx="352" cy="138" rx="10" ry="5" transform="rotate(36 352 138)"/>
+      <ellipse cx="376" cy="160" rx="10" ry="5" transform="rotate(56 376 160)"/>
+      <ellipse cx="340" cy="148" rx="9" ry="4.5" transform="rotate(28 340 148)"/>
+      <ellipse cx="352" cy="160" rx="9" ry="4.5" transform="rotate(50 352 160)"/>
+      <ellipse cx="335" cy="158" rx="8" ry="4" transform="rotate(22 335 158)"/>
+      <ellipse cx="364" cy="165" rx="8" ry="4" transform="rotate(62 364 165)"/>
+
+      <!-- UPPER RIGHT CLUSTER -->
+      <ellipse cx="400" cy="130" rx="11" ry="5.5" transform="rotate(52 400 130)"/>
+      <ellipse cx="388" cy="118" rx="10" ry="5" transform="rotate(42 388 118)"/>
+      <ellipse cx="408" cy="142" rx="10" ry="5" transform="rotate(62 408 142)"/>
+      <ellipse cx="376" cy="132" rx="9" ry="4.5" transform="rotate(36 376 132)"/>
+      <ellipse cx="390" cy="142" rx="9" ry="4.5" transform="rotate(56 390 142)"/>
+      <ellipse cx="382" cy="150" rx="8" ry="4" transform="rotate(46 382 150)"/>
+
+      <!-- FAR RIGHT CLUSTER -->
+      <ellipse cx="430" cy="110" rx="11" ry="5.5" transform="rotate(55 430 110)"/>
+      <ellipse cx="418" cy="100" rx="10" ry="5" transform="rotate(45 418 100)"/>
+      <ellipse cx="438" cy="122" rx="10" ry="5" transform="rotate(65 438 122)"/>
+      <ellipse cx="444" cy="112" rx="9" ry="4.5" transform="rotate(40 444 112)"/>
+      <ellipse cx="422" cy="118" rx="9" ry="4.5" transform="rotate(58 422 118)"/>
+      <ellipse cx="432" cy="128" rx="8" ry="4" transform="rotate(70 432 128)"/>
+      <ellipse cx="410" cy="108" rx="8" ry="4" transform="rotate(35 410 108)"/>
+
+    </g>
+
+    <!-- ===== GLOBE ===== -->
+    <circle cx="250" cy="268" r="28" fill="#7BC8D4"/>
+    <!-- Americas land masses -->
+    <path d="M 238,254 C 242,248 248,246 254,248 C 259,247 263,250 263,256 C 265,261 262,267 259,271 C 255,275 250,276 246,273 C 241,270 237,265 236,260 C 235,257 236,255 238,254 Z" fill="#5aaa48" opacity="0.88"/>
+    <path d="M 233,264 C 235,260 238,258 240,261 C 242,265 240,270 237,272 C 234,272 231,269 233,264 Z" fill="#5aaa48" opacity="0.75"/>
+    <!-- Globe grid -->
+    <ellipse cx="250" cy="268" rx="11" ry="28" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="0.9"/>
+    <line x1="222" y1="268" x2="278" y2="268" stroke="rgba(255,255,255,0.5)" stroke-width="0.9"/>
+    <path d="M 223,260 Q 250,255 277,260" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="0.7"/>
+    <path d="M 223,276 Q 250,281 277,276" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="0.7"/>
+    <!-- Globe outline -->
+    <circle cx="250" cy="268" r="28" fill="none" stroke="#709248" stroke-width="1.8"/>
+
+    <!-- ===== ROOTS ===== -->
+    <g stroke="#709248" stroke-linecap="round" stroke-linejoin="round">
+
+      <!-- Center trunk roots -->
+      <path d="M 250,296 C 248,318 244,344 240,372" stroke-width="4"/>
+      <path d="M 250,296 C 252,318 256,344 260,372" stroke-width="4"/>
+
+      <!-- Left main roots -->
+      <path d="M 247,308 C 230,326 210,346 185,364" stroke-width="3.2"/>
+      <path d="M 244,322 C 223,340 198,360 168,376" stroke-width="2.8"/>
+      <path d="M 240,338 C 216,355 188,372 158,386" stroke-width="2.3"/>
+
+      <!-- Right main roots -->
+      <path d="M 253,308 C 270,326 290,346 315,364" stroke-width="3.2"/>
+      <path d="M 256,322 C 277,340 302,360 332,376" stroke-width="2.8"/>
+      <path d="M 260,338 C 284,355 312,372 342,386" stroke-width="2.3"/>
+
+      <!-- Left root sub-branches -->
+      <path d="M 183,366 C 168,376 152,384 138,390" stroke-width="1.9"/>
+      <path d="M 165,378 C 150,386 136,392 122,396" stroke-width="1.6"/>
+      <path d="M 146,388 C 133,396 120,402 108,406" stroke-width="1.4"/>
+
+      <!-- Left root leaf tips -->
+      <path d="M 138,391 C 130,398 121,406 116,415 C 113,421 118,425 125,420 C 132,414 136,406 138,398 Z" stroke-width="1.3"/>
+      <path d="M 122,397 C 113,404 104,412 100,420 C 98,426 103,429 110,424 C 116,418 120,410 122,402 Z" stroke-width="1.2"/>
+      <path d="M 106,406 C 99,413 92,420 90,428 C 89,433 94,435 100,430 Z" stroke-width="1.1"/>
+
+      <!-- Right root sub-branches -->
+      <path d="M 317,366 C 332,376 348,384 362,390" stroke-width="1.9"/>
+      <path d="M 335,378 C 350,386 364,392 378,396" stroke-width="1.6"/>
+      <path d="M 354,388 C 367,396 380,402 392,406" stroke-width="1.4"/>
+
+      <!-- Right root leaf tips -->
+      <path d="M 362,391 C 370,398 379,406 384,415 C 387,421 382,425 375,420 C 368,414 364,406 362,398 Z" stroke-width="1.3"/>
+      <path d="M 378,397 C 387,404 396,412 400,420 C 402,426 397,429 390,424 C 384,418 380,410 378,402 Z" stroke-width="1.2"/>
+      <path d="M 394,406 C 401,413 408,420 410,428 C 411,433 406,435 400,430 Z" stroke-width="1.1"/>
+
+      <!-- Center root endings -->
+      <path d="M 240,372 C 236,384 233,396 231,408" stroke-width="1.8"/>
+      <path d="M 260,372 C 264,384 267,396 269,408" stroke-width="1.8"/>
+      <path d="M 247,408 C 244,418 242,428 241,436" stroke-width="1.3"/>
+      <path d="M 255,408 C 258,418 260,428 261,436" stroke-width="1.3"/>
+
+    </g>
+
+  </g>
+
+</svg>
